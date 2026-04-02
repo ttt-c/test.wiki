@@ -6,7 +6,7 @@ Bienvenido a la **wiki oficial de ani-es**. Aquí encontrarás guías, documenta
 
 ## 🔹 Índice
 
-- [Guías](#guías)  
+- [Guías](#-gu%C3%ADas)  
 - [FAQ](#faq)  
 - [Contribuir](#contribuir)  
 - [Licencia](#licencia)  
