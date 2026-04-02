@@ -9,7 +9,7 @@
 
 3. **Añade `mpv` al PATH**  
 - Presiona `Win + X` → **Sistema** → **Configuración avanzada del sistema** → **Variables de entorno**.  
-- En **Variables del sistema**, selecciona `Path` → **Editar** → **Nuevo** y añade la ruta donde está `mpv.exe`.  
+- En **Variables del sistema**, selecciona `Path` → **Editar** → **Nuevo** y añade la ruta donde está `C:\mpv\`.  
 - Haz clic en **Aceptar** en todas las ventanas.
 
 4. **Verifica la instalación**  
