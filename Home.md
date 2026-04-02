@@ -15,4 +15,4 @@ Bienvenido a la **wiki oficial de ani-es**. Aquí encontrarás guías, documenta
 
 ## 🔹 Guías
 
-### [Cómo descargar y añadir `mpv` al PATH en Windows](https://github.com/ttt-c/test/wiki/C%C3%B3mo-descargar-y-a%C3%B1adir--mpv-al-PATH-en-Windows)
+### 1. [Cómo descargar y añadir `mpv` al PATH en Windows](https://github.com/ttt-c/test/wiki/C%C3%B3mo-descargar-y-a%C3%B1adir--mpv-al-PATH-en-Windows)
